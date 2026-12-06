@@ -170,7 +170,7 @@
         "name": "Claim a free day pass",
         "target": {
           "@type": "EntryPoint",
-          "urlTemplate": "https://bayshoreac.com/free-pass.html",
+          "urlTemplate": "https://bayshoreac.com/free-pass",
           "actionPlatform": [
             "http://schema.org/DesktopWebPlatform",
             "http://schema.org/MobileWebPlatform"
@@ -208,7 +208,7 @@
 <body>
 <!-- NAV -->
 <nav id="navbar">
-  <a href="index.html" class="nav-logo" aria-label="Bayshore Athletic Club — home">
+  <a href="/" class="nav-logo" aria-label="Bayshore Athletic Club — home">
     <svg class="nav-logo-mark" viewBox="0 0 400 400" role="img" aria-label="Bayshore Athletic Club">
       <defs>
         <path id="navArcTop" d="M 200,200 m -132,0 a 132,132 0 0 1 264,0" />
@@ -235,12 +235,12 @@
     </svg>
   </a>
   <ul class="nav-links">
-    <li><a href="memberships.html">Membership</a></li>
-    <li><a href="classes.html">Classes</a></li>
-    <li><a href="personal-training.html">Personal Training</a></li>
-    <li><a href="amenities.html">Amenities</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="free-pass.html" class="nav-cta">Free Day Pass</a></li>
+    <li><a href="/memberships">Membership</a></li>
+    <li><a href="/classes">Classes</a></li>
+    <li><a href="/personal-training">Personal Training</a></li>
+    <li><a href="/amenities">Amenities</a></li>
+    <li><a href="/contact">Contact</a></li>
+    <li><a href="/free-pass" class="nav-cta">Free Day Pass</a></li>
   </ul>
   <div class="hamburger" id="hamburger" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -249,13 +249,13 @@
 
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
-  <a href="index.html" onclick="closeMobile()">Home</a>
-  <a href="memberships.html" onclick="closeMobile()">Membership</a>
-  <a href="classes.html" onclick="closeMobile()">Classes</a>
-  <a href="personal-training.html" onclick="closeMobile()">Personal Training</a>
-  <a href="amenities.html" onclick="closeMobile()">Amenities</a>
-  <a href="contact.html" onclick="closeMobile()">Contact</a>
-  <a href="free-pass.html" onclick="closeMobile()" style="color:var(--accent-lt)">Free Day Pass</a>
+  <a href="/" onclick="closeMobile()">Home</a>
+  <a href="/memberships" onclick="closeMobile()">Membership</a>
+  <a href="/classes" onclick="closeMobile()">Classes</a>
+  <a href="/personal-training" onclick="closeMobile()">Personal Training</a>
+  <a href="/amenities" onclick="closeMobile()">Amenities</a>
+  <a href="/contact" onclick="closeMobile()">Contact</a>
+  <a href="/free-pass" onclick="closeMobile()" style="color:var(--accent-lt)">Free Day Pass</a>
 </div>
 <!-- HERO (stays dark for impact) -->
 <section id="hero">
@@ -288,8 +288,8 @@
 
       <h1 class="hero-sub">Premium gym floor, group classes, recovery and physical therapy, locker rooms, smoothie bar, babysitting, tanning.</h1>
       <div class="hero-actions">
-        <a href="memberships.html" class="btn-primary">Explore Memberships</a>
-        <a href="amenities.html" class="btn-outline">Amenities</a>
+        <a href="/memberships" class="btn-primary">Explore Memberships</a>
+        <a href="/amenities" class="btn-outline">Amenities</a>
       </div>
       <p class="hero-trust">Braintree, MA · Serving the South Shore since 1994</p>
     </div>
@@ -301,7 +301,7 @@
     FREE DAY PASS
     <span>No commitment. No pressure. Experience Bayshore as a full member.</span>
   </div>
-  <a href="free-pass.html" class="btn-accent">Claim Your Pass →</a>
+  <a href="/free-pass" class="btn-accent">Claim Your Pass →</a>
 </div>
 <!-- STATS (dark stripe) -->
 <section id="stats">
@@ -332,7 +332,7 @@
     <p class="section-body">A premium gym floor, a full class schedule, certified trainers, and the extras most gyms don't bother with.</p>
 
     <div class="explore-grid">
-      <a href="classes.html" class="explore-card">
+      <a href="/classes" class="explore-card">
         <img class="explore-media" src="images/gym-studio.jpg" alt="Group fitness studio at Bayshore Athletic Club" loading="lazy" decoding="async">
         <span class="explore-body">
           <span class="explore-name">Classes</span>
@@ -340,7 +340,7 @@
           <span class="explore-link">See the schedule</span>
         </span>
       </a>
-      <a href="personal-training.html" class="explore-card">
+      <a href="/personal-training" class="explore-card">
         <!-- The four trainers as one tile. These use purpose-cut 4:3 crops
              (images/*-tile.jpg, generated from the portraits on the Personal
              Training page) rather than the originals, so each person is framed
@@ -357,7 +357,7 @@
           <span class="explore-link">Meet the trainers</span>
         </span>
       </a>
-      <a href="amenities.html" class="explore-card">
+      <a href="/amenities" class="explore-card">
         <img class="explore-media" src="images/smoothie-bar.jpg" alt="The smoothie bar at Bayshore Athletic Club" loading="lazy" decoding="async">
         <span class="explore-body">
           <span class="explore-name">Amenities</span>
@@ -365,7 +365,7 @@
           <span class="explore-link">See the club</span>
         </span>
       </a>
-      <a href="memberships.html" class="explore-card">
+      <a href="/memberships" class="explore-card">
         <img class="explore-media" src="images/gym-cardio.jpg" alt="Cardio floor at Bayshore Athletic Club" loading="lazy" decoding="async">
         <span class="explore-body">
           <span class="explore-name">Membership</span>
@@ -432,8 +432,8 @@
     <h2 class="section-title">READY WHEN YOU ARE</h2>
     <p class="section-body">Come see the new building for yourself. Grab a free day pass or pick the plan that fits.</p>
     <div class="cta-actions">
-      <a href="free-pass.html" class="btn-primary">Try It Free</a>
-      <a href="memberships.html" class="btn-outline">View Memberships</a>
+      <a href="/free-pass" class="btn-primary">Try It Free</a>
+      <a href="/memberships" class="btn-outline">View Memberships</a>
     </div>
   </div>
 </section>
@@ -442,14 +442,14 @@
   <div class="footer-row">
     <div class="footer-logo">Bayshore Athletic Club</div>
     <div class="footer-links">
-      <a href="classes.html">Classes</a>
-      <a href="personal-training.html">Personal Training</a>
-      <a href="memberships.html">Membership</a>
-      <a href="amenities.html">Amenities</a>
-      <a href="contact.html">Contact</a>
-      <a href="free-pass.html">Free Pass</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
+      <a href="/classes">Classes</a>
+      <a href="/personal-training">Personal Training</a>
+      <a href="/memberships">Membership</a>
+      <a href="/amenities">Amenities</a>
+      <a href="/contact">Contact</a>
+      <a href="/free-pass">Free Pass</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
     </div>
     <div class="footer-social">
       <a href="https://www.facebook.com/bayshore.athletic.club/" target="_blank" rel="noopener" aria-label="Bayshore Athletic Club on Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.5 1.49-3.89 3.77-3.89 1.1 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94Z"/></svg></a>
